@@ -1,0 +1,18 @@
+[project]
+name = "weaknet-dl"
+version = "0.1.0"
+description = "A robust file downloader for unstable network conditions"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "tenacity>=8.0.0",
+    "requests>=2.28.0",
+    "tqdm>=4.65.0",
+]
+
+[project.scripts]
+weaknet-dl = "weaknet_dl.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
