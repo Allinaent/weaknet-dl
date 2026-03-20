@@ -1,0 +1,2 @@
+[console_scripts]
+weaknet-dl = weaknet_dl.cli:main

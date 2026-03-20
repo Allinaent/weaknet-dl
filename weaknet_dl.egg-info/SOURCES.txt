@@ -1,0 +1,11 @@
+README.md
+setup.py
+weaknet_dl/__init__.py
+weaknet_dl/cli.py
+weaknet_dl/downloader.py
+weaknet_dl.egg-info/PKG-INFO
+weaknet_dl.egg-info/SOURCES.txt
+weaknet_dl.egg-info/dependency_links.txt
+weaknet_dl.egg-info/entry_points.txt
+weaknet_dl.egg-info/requires.txt
+weaknet_dl.egg-info/top_level.txt
